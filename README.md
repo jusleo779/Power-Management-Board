@@ -16,7 +16,7 @@ An adjustable linear bench power supply on a 2-layer PCB, designed in Altium and
 | Logic supply | 5 V from a RECOM R-78K5.0-2.0 switching module | about 5 V |
 | Protection | Reverse-polarity diode, current limit, LM317 thermal shutdown | Current limit tested |
 | Display | 3-digit 7-segment, multiplexed by an Arduino Nano | Not working |
-| PCB | 2 layers, 107 × 111 mm, 1 oz copper, 44 parts (25 SMD, 19 through-hole) | |
+| PCB | 2 layers, 100 × 100 mm, 1 oz copper, 44 parts (25 SMD, 19 through-hole) | |
 | Design tool | Altium Designer 26 | |
 
 ## Block diagram
